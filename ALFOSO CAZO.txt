@@ -1,0 +1,358 @@
+<!alfonso html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESCUELA SECUNDARIA  ALFONSO CASO</title>
+
+    <style>                                                        
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            color:#333;
+        }
+
+        header {
+            background: #011d40;
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 48px;
+        }
+
+        header p {
+            font-size: 20px;
+            margin-top: 10px;
+        }
+
+        section {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+        }
+
+        h2 {
+            border-left: 5px solid #0077cc;
+            padding-left: 10px;
+        }
+
+        .proyectos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #fafafa;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #222;
+            color: white;
+            margin-top: 40px;
+        }
+
+        a {
+            color: #0077cc;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1></h1>
+        <p>SECUNDARIA  ALFONSO CASO</p>
+    </header>
+
+    <section>
+        <h2>BIENVENIDOS</h2>
+        <p>En nuestra secundaria formamos jóvenes líderes, creativos y comprometidos con
+               su futuro. Somos una institución que combina excelencia académica, valores humanos 
+               y actividades extracurriculares para ofrecer una educación integral.
+            
+        </p>
+    </section>
+
+    <section>
+        <h2>Habilidades</h2>
+        <ul>
+            <li> 📚 Educación de calidad: Planes de estudio actualizados y docentes
+                   capacitados que inspiran el aprendizaje.</li>
+            <li>- 🤝 Valores y convivencia: Fomentamos el respeto, la responsabilidad 
+                   y el trabajo en equipo.</li>
+            <li>- 🎨 Talentos y creatividad: Talleres artísticos, deportivos y tecnológicos 
+                    para descubrir y potenciar habilidades.</li>
+            <li>- 🎨 Talentos y creatividad: Talleres artísticos, deportivos y tecnológicos
+                    para descubrir y potenciar habilidades.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Proyectos</h2>
+        <div class="proyectos">
+            <div class="card">
+                <h3>Ciencia y Tecnología</h3>
+                <p>
+           Club de robótica y programación.r </p>
+           <p>Feria de ciencias con proyectos de investigación escolar.<p/>
+                <a href="C:\Users\usuario\Pictures\htmlWhatsApp Image 2026-03-27 at 9.12.04 AM (1). jpeg">Ver más</a>
+            </div>
+
+            <div class="card">
+                <h3>- Arte y Cultura</h3>
+                <p>Murales y exposiciones artísticas creadas por los alumnos..</p>
+                <p>Rescate de tradiciones locales y festivales culturales.<p/>
+                <a href="C:\Users\usuario\Pictures\html\WhatsApp Image 2026-03-27 at 9.12.06 AM.jpeg">Ver más</a>
+            </div>
+
+            <div class="card">
+                <h3>Deporte y Salud</h3>
+                <p>Torneos internos y participación en competencias regionales.</p>
+                <p>Proyectos de vida saludable: nutrición y actividad física.<p/>
+                <a href="#">Ver más</a>
+            </div>
+        </div>
+
+    <section>
+        <h2>talleres</h2> 
+      <div class="talleres">
+      <div class="card">
+       <h3>informatica</h3>
+       
+    <p>
+<li>📘 1° de secundaria Ofimática básica: Word, PowerPoint, Excel. Manejo de internet
+ seguro: búsquedas, correo electrónico, seguridad digital. Introducción a hardware y software
+: partes de la computadora, sistemas operativos. Diseño básico: edición de imágenes sencillas
+(Paint, Canva, GIMP).</li>
+<li>📗 2° de secundaria Programación inicial: PSelnt, lógica de algoritmos. Diseño web básico: 
+HTML para páginas simples. Bases de datos sencillas: introducción a tablas y registros. Multimedia:
+ edición de audio y video básico.</li>
+<li>📙 3° de secundaria Programación intermedia: HTML Diseño web avanzado: HTML,
+ Robótica y electrónica básica: Arduino, sensores, proyectos prácticos.
+Ciberseguridad básica: contraseñas seguras, protección de datos, ética digital.</li>
+</p>
+  <img src="C:\Users\usuario\Pictures\html\imagen 1.jpeg" alt="istalaciones de informatica" width="300" height="200">
+  <li></li>
+
+<a href="C:\Users\usuario\Pictures\html\WhatsApp Image 2026-03-27 at 9.12.07 AM.jpeg"  >Ver más</a>
+
+</div>
+  
+    </section>
+     
+    <div class="card">
+    <h3>diseño arquitectonico</h3>
+   <p>
+<li>📘 1° de secundaria – Fundamentos del diseño
+Introducción al espacio arquitectónico: nociones básicas de forma, función y estética.
+
+Dibujo técnico inicial: uso de escuadras, compás y reglas para planos sencillos.
+
+Representación gráfica básica: croquis, bocetos y perspectivas simples.
+
+Materiales y construcción básica: conocer tipos de materiales y sus usos.
+
+</LI>
+
+<li>📗 2° de secundaria – Desarrollo del diseño
+Planificación de espacios: distribución de áreas en viviendas y edificios pequeños.
+
+Dibujo arquitectónico digital: introducción a software como AutoCAD o SketchUp.
+
+Maquetas sencillas: construcción de modelos físicos con cartón, madera o reciclados.
+
+Historia de la arquitectura: conocer estilos y referentes clásicos y modernos.
+
+</LI>
+
+<li>📙 3° de secundaria – Aplicación práctica
+Diseño arquitectónico intermedio: proyectos más completos (casas, espacios públicos).
+
+Modelado 3D avanzado: uso de programas para renders y visualizaciones realistas.
+
+Sustentabilidad y urbanismo básico: nociones de eficiencia energética y diseño responsable.
+
+Presentación de proyectos: planos ejecutivos, renders y exposición oral.</LI>
+</p>
+<img src="C:\Users\usuario\Pictures\html\imagen 6.jpeg" alt="istalaciones de diseño arquitectonico" width="300" height="200">
+<li></li>
+
+     <a href="C:\Users\usuario\Pictures\html\WhatsApp Image 2026-03-27 at 9.12.02 AM.jpeg">Ver más</a>
+
+<div class="card">
+    <h3>turismo</h3>
+   <p>
+<li>📘 1° de secundaria – Fundamentos del turismo
+Introducción al turismo: conceptos básicos, tipos de turismo (cultural, natural, recreativo).
+
+Geografía turística: principales destinos nacionales e internacionales.
+
+Patrimonio cultural y natural: reconocimiento de sitios históricos y áreas protegidas.
+
+Atención al visitante: nociones de hospitalidad y servicio.</LI>
+
+<li>📗 2° de secundaria – Desarrollo de conocimientos turísticos
+Planificación de viajes: itinerarios sencillos, transporte y hospedaje.
+
+Turismo sostenible: cuidado del medio ambiente y respeto cultural.
+
+Promoción turística: elaboración de folletos, carteles y presentaciones.
+
+Gastronomía y tradiciones: importancia de la cocina y costumbres locales en el turismo.</LI>
+
+<li>📙 3° de secundaria – Aplicación práctica
+Gestión de proyectos turísticos: organización de visitas guiadas y recorridos.
+
+Tecnología en turismo: uso de plataformas digitales para reservas y promoción.
+
+Turismo alternativo: ecoturismo, turismo de aventura, turismo rural.
+
+Normatividad y ética turística: reglas básicas de seguridad y comportamiento responsable.</LI>
+</p>
+
+<img src="C:\Users\usuario\Pictures\html\imagen 1.jpeg" alt="istalaciones de turismo" width="300" height="200">
+  <li></li>
+
+<a href="C:\Users\usuario\Pictures\html\WhatsApp Image 2026-03-27 at 9.12.05 AM.jpeg"  >Ver más</a>
+
+
+  <div class="card">
+    <h3>carpinteria</h3>
+   <p>
+<li>📘 1° de secundaria – Fundamentos de carpintería
+Conocimiento de herramientas básicas: martillo, serrucho, formón, taladro manual.
+
+Tipos de madera: clasificación, propiedades y usos comunes.
+
+Medición y trazado: uso de regla, escuadra y cinta métrica.
+
+Uniones simples: clavos, tornillos y ensambles básicos.</LI>
+
+
+<li>📗 2° de secundaria – Desarrollo de técnicas
+Uso de herramientas eléctricas: taladro eléctrico, lijadora, sierra circular.
+
+Cortes y ensamblajes intermedios: ensambles en caja, espiga y ranura.
+
+Acabados básicos: lijado, barnizado y pintura.
+
+Elaboración de piezas sencillas: bancos, repisas, cajas de madera.</LI>
+
+
+<li>📙 3° de secundaria – Aplicación práctica
+Diseño de muebles: planos y bocetos para mesas, sillas y estanterías.
+
+Construcción de proyectos completos: muebles funcionales y decorativos.
+
+Técnicas avanzadas de unión: ensambles ocultos, bisagras y herrajes.
+
+Sustentabilidad en carpintería: uso de maderas recicladas y aprovechamiento responsable.</LI>
+    </p>
+<img src="C:\Users\usuario\Pictures\html\imagen #.jpeg" alt="istalaciones de carpinteria" width="300" height="200">
+  <li></li>
+
+<a href="C:\Users\usuario\Pictures\html\imagen #.jpeg"  >Ver más</a>
+
+<div class="card">
+    <h3>corte y confeccion</h3>
+   <p>
+<li>📘 1° de secundaria – Fundamentos de corte y confección
+Conocimiento de materiales: tipos de telas, hilos y accesorios básicos.
+
+Herramientas de trabajo: tijeras, agujas, máquina de coser, cinta métrica.
+
+Medición y trazado: tomar medidas y trasladarlas al papel.
+
+Costura básica: puntadas a mano y uso inicial de la máquina de coser.</LI>
+
+<li>📗 2° de secundaria – Desarrollo de técnicas
+Patronaje básico: elaboración de moldes sencillos para prendas.
+
+Corte de telas: técnicas para cortar con precisión según el patrón.
+
+Confección de prendas simples: faldas, blusas o camisas básicas.
+
+Acabados iniciales: dobladillos, cierres y botones.</LI>
+
+<li>📙 3° de secundaria – Aplicación práctica
+Patronaje intermedio: moldes más complejos y adaptaciones de diseños.
+
+Confección de prendas completas: vestidos, pantalones y uniformes.
+
+Técnicas avanzadas de costura: pinzas, forros, cremalleras invisibles.
+
+Diseño creativo: personalización de prendas con bordados, aplicaciones o combinaciones de telas.</LI>
+
+</p>
+<img src="C:\Users\usuario\Pictures\html\imagen #.jpeg" alt="istalaciones de corte y confeccion" width=300" height="200">
+  <li></li>
+
+<a href="C:\Users\usuario\Pictures\html\imagen #.jpeg"  >Ver más</a>
+
+<div class="card">
+    <h3>ofomotica</h3>
+   <p>
+<li>📘 1° de secundaria – Fundamentos de ofimática
+Procesador de textos (Word): creación de documentos, formato básico, inserción de imágenes y tablas.
+
+Presentaciones (PowerPoint): diapositivas simples, uso de plantillas y transiciones.
+
+Hojas de cálculo (Excel): operaciones básicas, fórmulas sencillas y gráficos iniciales.
+
+Internet seguro: búsquedas, correo electrónico y seguridad digital.</LI>
+
+<li>📗 2° de secundaria – Desarrollo de habilidades
+Word avanzado: estilos, tablas complejas, referencias y portadas.
+
+PowerPoint intermedio: animaciones, diseño de presentaciones dinámicas y multimedia.
+
+Excel intermedio: funciones, filtros, tablas dinámicas básicas.
+
+Gestión digital: almacenamiento en la nube y colaboración en línea.</LI>
+
+<li>📙 3° de secundaria – Aplicación práctica
+Word profesional: documentos largos con índices, referencias cruzadas y secciones.
+
+PowerPoint avanzado: presentaciones interactivas, hipervínculos y videos integrados.
+
+Excel avanzado: gráficos dinámicos, funciones estadísticas y análisis de datos.
+
+Integración de herramientas</LI>
+
+
+<img src="C:\Users\usuario\Pictures\html\imagen #.jpeg" alt="istalaciones de corte y confeccion" width=300" height="200">
+  <li></li>
+
+<a href="C:\Users\usuario\Pictures\html\imagen #.jpeg"  >Ver más</a>
+
+
+
+
+
+
+        
+
+    <footer>
+        © 2026 Edwin — Escuela Alfonso Cazo 
+    </footer>
+
+</body>
+</html>
